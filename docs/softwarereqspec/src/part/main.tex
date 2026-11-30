@@ -403,6 +403,75 @@ scheda e conferma l'invio dell'email all'atleta.
   \label{fig:mockupPT05Conferma}
 \end{figure}
 
+\subsubsection{PT-08: Visualizzazione Atleti}
+Le figure seguenti mostrano il flusso principale del caso d'uso PT-08
+e il flusso alternativo 2a. Le figure usano anche altri atleti di
+esempio.
+
+La figura \ref{fig:mockupPT08Elenco} mostra l'elenco degli atleti del
+PT (passi 1 e 2). Il sistema mostra gli atleti in ordine alfabetico per
+cognome. Per ogni atleta mostra il cognome, il nome e l'email. Il PT
+preme su un atleta per aprire la pagina di dettaglio (passo 3).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{diagrams/Mockups/PT-08/screens/pt08-01-elenco-atleti.png}
+  \caption{Mockup dell'elenco degli atleti (PT-08, passi 1 e 2)}
+  \label{fig:mockupPT08Elenco}
+\end{figure}
+
+La figura \ref{fig:mockupPT08Vuoto} mostra l'elenco quando il PT non ha
+atleti (flusso alternativo 2a). Il sistema mostra il messaggio
+\enquote{Nessun atleta registrato}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{diagrams/Mockups/PT-08/screens/pt08-02-nessun-atleta.png}
+  \caption{Mockup dell'elenco senza atleti (PT-08, flusso alternativo 2a)}
+  \label{fig:mockupPT08Vuoto}
+\end{figure}
+
+La figura \ref{fig:mockupPT08Schede} mostra la pagina di dettaglio di
+un atleta (passo 4). In alto il sistema mostra il nome, l'età,
+l'altezza, il peso e le palestre dell'atleta. La pagina divide gli
+altri dati in tre tab: Schede, Appuntamenti e Profilo. Il tab Schede
+elenca le schede assegnate con il nome, il periodo e lo stato. Il
+sistema segnala le assegnazioni in bozza. Il pulsante \enquote{Assegna
+nuova Scheda} continua con il caso d'uso PT-05 (passi 5 e 6). Il PT
+preme su una scheda confermata per personalizzarla (flusso alternativo
+5a). Il pulsante \enquote{Riprendi} riprende un'assegnazione in bozza
+(flusso alternativo 5b). Il menu accanto al pulsante di assegnazione
+contiene \enquote{Termina Rapporto} (flusso alternativo 5c).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{diagrams/Mockups/PT-08/screens/pt08-03-dettaglio-schede.png}
+  \caption{Mockup delle schede nel dettaglio di un atleta (PT-08, passo 4)}
+  \label{fig:mockupPT08Schede}
+\end{figure}
+
+La figura \ref{fig:mockupPT08Appuntamenti} mostra il tab Appuntamenti
+(passo 4). Il sistema elenca gli appuntamenti e le richieste di
+appuntamento dell'atleta con la data, l'ora e lo stato.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{diagrams/Mockups/PT-08/screens/pt08-04-dettaglio-appuntamenti.png}
+  \caption{Mockup degli appuntamenti nel dettaglio di un atleta (PT-08, passo 4)}
+  \label{fig:mockupPT08Appuntamenti}
+\end{figure}
+
+La figura \ref{fig:mockupPT08Profilo} mostra il tab Profilo (passo 4).
+Il sistema mostra i dati anagrafici, i dati fisici e le palestre
+dell'atleta. Tutti i dati sono in sola lettura (Nota 1).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{diagrams/Mockups/PT-08/screens/pt08-05-dettaglio-profilo.png}
+  \caption{Mockup del profilo nel dettaglio di un atleta (PT-08, passo 4)}
+  \label{fig:mockupPT08Profilo}
+\end{figure}
+
 \newpage
 \section{Implementazione}
 \subsection{Architettura di Sistema}
