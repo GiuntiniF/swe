@@ -19,7 +19,8 @@ import {
 
 const line = "1px solid var(--mantine-color-default-border)";
 const VIOLET = "var(--mantine-color-violet-light-color)";
-const toNum = (v: number | string) => (v === "" ? "" : Number(v));
+/** Un testo che non è un numero (per esempio ",") vale come campo vuoto: flusso 9a. */
+const toNum = (v: number | string) => (v === "" || Number.isNaN(Number(v)) ? "" : Number(v));
 
 function Crumbs() {
   const update = useUpdate();
