@@ -204,6 +204,41 @@ I mockup spiegano i passi dei casi d'uso. Non definiscono l'aspetto
 finale dell'applicazione. Le figure usano dati di esempio: l'atleta è
 Mario Rossi e la scheda è \enquote{Forza avanzata}.
 
+\subsubsection{U-01: Login}
+Le figure seguenti mostrano il flusso principale del caso d'uso U-01
+e il flusso alternativo 5a. La pagina è uguale per il PT e per
+l'atleta.
+
+La figura \ref{fig:mockupU01Login} mostra la pagina di login (passi
+1, 2 e 3). Il sistema mostra il form con l'email e la password.
+L'icona nel campo della password mostra o nasconde la password. Il
+pulsante \enquote{Accedi} invia le credenziali (passo 4). Se le
+credenziali sono valide, il sistema indirizza l'utente alla propria
+area (passo 6). Al primo accesso il sistema indirizza l'atleta al caso
+d'uso A-01 (flusso alternativo 6a). Il link \enquote{Password
+dimenticata?} continua con il caso d'uso U-02.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{diagrams/Mockups/U-01/screens/u01-01-login.png}
+  \caption{Mockup della pagina di login (U-01, passi 1, 2, 3 e 4)}
+  \label{fig:mockupU01Login}
+\end{figure}
+
+La figura \ref{fig:mockupU01Errore} mostra il form quando le
+credenziali non sono valide (flusso alternativo 5a). Il sistema mostra
+il messaggio \enquote{Email o password non validi} e segnala insieme i
+due campi. Il messaggio è lo stesso quando l'email non è registrata e
+quando la password non corrisponde. Il sistema mantiene l'email e
+svuota il campo della password.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{diagrams/Mockups/U-01/screens/u01-02-credenziali-non-valide.png}
+  \caption{Mockup del login con credenziali non valide (U-01, flusso alternativo 5a)}
+  \label{fig:mockupU01Errore}
+\end{figure}
+
 \subsubsection{PT-04: Configurazione Sessioni di Allenamento in una Scheda}
 Le figure seguenti mostrano il flusso principale del caso d'uso PT-04
 e alcuni flussi alternativi. Ogni passo ha una pagina. In alto il

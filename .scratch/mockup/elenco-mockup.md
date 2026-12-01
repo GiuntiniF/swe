@@ -1,6 +1,6 @@
 # Elenco dei mockup dell'interfaccia
 
-Stato verificato il 2026-11-30.
+Stato verificato il 2026-12-01.
 
 Legenda:
 
@@ -15,7 +15,7 @@ Stile per i nuovi mockup: prototipo Mantine nello stile di PT-05 (variante A, de
 
 | ID | Maschera | Casi d'uso | Stato | Dove |
 |----|----------|------------|-------|------|
-| M-01 | Login | U-01 | mancante | — |
+| M-01 | Login | U-01 | presente | `Mockups/U-01/screens/u01-01…02` |
 | M-02 | Recupero password | U-02 | mancante | — |
 | M-03 | Elenco atleti | PT-08 | presente | `Mockups/PT-08/screens/pt08-01…02` |
 | M-04 | Dettaglio atleta | PT-08, PT-17 | presente (PT-17 parziale) | `Mockups/PT-05/screens/pt05-01-dettaglio-atleta.png` |
@@ -30,13 +30,14 @@ Stile per i nuovi mockup: prototipo Mantine nello stile di PT-05 (variante A, de
 | M-13 | Schede assegnate all'atleta | A-03 | mancante | — |
 | M-14 | Richiesta di appuntamento | A-02 | mancante | — |
 
-**Presenti:** M-03…M-09 (7). **Parziali:** nessuno. **Da fare:** M-01, M-02, M-10, M-11, M-12, M-13, M-14 (7).
+**Presenti:** M-01, M-03…M-09 (8). **Parziali:** nessuno. **Da fare:** M-02, M-10, M-11, M-12, M-13, M-14 (6).
 
 ---
 
 ## 1. Maschere comuni di accesso
 
-- [ ] **M-01: Login (`U-01`)**
+- [x] **M-01: Login (`U-01`)**
+  - Presente: `Mockups/U-01/screens/u01-01-login.png` (passi 1-4) e `u01-02-credenziali-non-valide.png` (flusso alternativo 5a), nella SRS come figure `fig:mockupU01Login` e `fig:mockupU01Errore`, dal prototipo `Mockups/U-01/prototype-u01-mantine/`.
   - Form con email e password, pulsante "Accedi" e link "Password dimenticata?".
   - Dalla SRS: un solo messaggio di errore "Email o password non validi" (flusso 5a). Al primo accesso l'atleta va ad A-01 (flusso 6a, vedi M-12).
 - [ ] **M-02: Recupero password (`U-02`)**
