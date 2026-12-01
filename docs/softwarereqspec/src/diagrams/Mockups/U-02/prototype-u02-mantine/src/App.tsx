@@ -13,7 +13,7 @@ const PAGES: Record<View, { step: string; Page: React.ComponentType }> = {
   sent: { step: "conferma dell'invio (passo 5, flusso 4a)", Page: Sent },
   email: { step: "email ricevuta, fuori dall'applicazione (passo 6)", Page: Email },
   reset: { step: "form della nuova password (passi 7 e 8, flusso 9a)", Page: Reset },
-  invalid: { step: "link non valido o scaduto (flusso 6a)", Page: Invalid },
+  invalid: { step: "link non valido o scaduto (flussi 6a e 9b)", Page: Invalid },
 };
 
 // Le password non compaiono mai nello stato mostrato.

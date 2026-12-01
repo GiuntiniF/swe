@@ -16,7 +16,7 @@ export type LinkStatus = "valido" | "scaduto" | "già usato";
 export const linkStatus = (l: ResetLink, now: number): LinkStatus =>
   l.used ? "già usato" : now - l.sentAt > LINK_MINUTES ? "scaduto" : "valido";
 
-// IPOTESI: la SRS parla di "requisiti minimi di lunghezza e composizione" ma non dice quali sono.
+// Note di U-02: requisiti minimi di lunghezza e composizione, gli stessi di PT-01 e A-01.
 const REQUIREMENTS: { text: string; ok: (p: string) => boolean }[] = [
   { text: "almeno 8 caratteri", ok: (p) => p.length >= 8 },
   { text: "almeno una lettera maiuscola", ok: (p) => /\p{Lu}/u.test(p) },

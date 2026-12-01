@@ -46,12 +46,12 @@ export const openLink = () => {
   clearPasswords();
   S.view = S.link && linkStatus(S.link, S.now) === "valido" ? "reset" : "invalid";
 };
-// Passi 8-10 e flusso 9a.
+// Passi 8-10, flussi 9a e 9b.
 export const submitPassword = () => {
-  // IPOTESI: il link si ricontrolla anche qui, perché può scadere con il form aperto. La SRS lo controlla solo al passo 6.
+  // 9b: il link può scadere con il form aperto, quindi si ricontrolla. Il flusso continua con 6a.
   if (!S.link || linkStatus(S.link, S.now) !== "valido") { clearPasswords(); S.view = "invalid"; return; }
   const missing = missingRequirements(S.password);
-  // IPOTESI: due password diverse rientrano nel flusso 9a, che non le nomina.
+  // 9a: anche due password diverse danno "Controllare i dati inseriti".
   const mismatch = S.password !== S.confirm;
   if (missing.length || mismatch) { S.error = { missing, mismatch }; return; }
   S.link.used = true;

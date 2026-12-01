@@ -131,7 +131,7 @@ export function Reset() {
   );
 }
 
-/** Flusso 6a: il rimando al passo 1 è la pagina di login con "Password dimenticata?". */
+/** Flussi 6a e 9b: il rimando al passo 1 è la pagina di login con "Password dimenticata?". */
 export function Invalid() {
   return (
     <Outcome color="red" icon={<IconLinkOff size={30} />} title="Link non valido o scaduto"
