@@ -1463,8 +1463,8 @@ seguenti:
     \texttt{isEditable(today)}. Il \texttt{Week} non è modificabile se
     l'assegnazione è in bozza oppure se la settimana è già trascorsa
     (Nota 2 di PT-09). In questi casi il service restituisce un
-    errore. La UI mostra solo le settimane modificabili, ma il service
-    ripete il controllo;
+    errore. La UI mostra le settimane trascorse in sola lettura, ma il
+    service ripete il controllo;
   \item altrimenti chiama il metodo \texttt{customize} di
     \texttt{AssignedExercise};
   \item salva l'assegnazione con il metodo \texttt{update} di
